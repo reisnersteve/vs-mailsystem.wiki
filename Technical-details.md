@@ -6,4 +6,4 @@ I tried various methods to store mail data. The biggest issue I had in the begin
 
 Also, the mail data is username dependent, meaning that if a player changes their name all mail data for their old name will not be accessible for them unless they change their name back. I thought about making it PlayerUID dependent, but that would eliminate the "mail" aspect, so I'll probably keep it that way. <br /><br />
 
-All mail data is stored as json with no encryption, so admins could read all mails in playerdata.json if they need to. In the future I may add a admin readmail command, where an admin can read all mails sent from/to players. Why? This makes moderation so much easier should the need arise.
+All mail data is stored as json with no encryption, so admins could read all mails in playerdata.json if they need to. In the future I may add an admin readmail command, where an admin can read all mails sent from/to players. Why? This makes moderation so much easier should the need arise.
