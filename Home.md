@@ -15,4 +15,4 @@
 
 <br />
 
-If you wanna know technical detais, check [this page](https://github.com/reisnersteve/vs-mailsystem/wiki/Technical-details) out.
+If you wanna know technical details, check [this page](https://github.com/reisnersteve/vs-mailsystem/wiki/Technical-details) out.
