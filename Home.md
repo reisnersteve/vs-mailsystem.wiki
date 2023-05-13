@@ -15,4 +15,9 @@
 
 <br />
 
+* /massmail [message] <br />
+>Send a mail to every player. Requires the "announce" privilege.
+
+<br />
+
 If you wanna know technical details, check [this page](https://github.com/reisnersteve/vs-mailsystem/wiki/Technical-details) out.
