@@ -13,7 +13,6 @@
 * /mail delete [id] <br />
 >Delete a mail with id [id]. You can get a list of mails with ids with /mail list. The id is the first number in each line.
 
-<br />
 
 * /massmail [message] <br />
 >Send a mail to every player. Requires the "announce" privilege.
